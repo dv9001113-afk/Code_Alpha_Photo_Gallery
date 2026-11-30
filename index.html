@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="logo">📷 PhotoGallery</h1>
+      <p class="tagline">Explore the World Through Lenses</p>
+    </div>
+  </header>
+
+  <!-- ===== FILTER BAR ===== -->
+  <nav class="filter-bar" aria-label="Category filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">🌿 Nature</button>
+    <button class="filter-btn" data-filter="city">🏙️ City</button>
+    <button class="filter-btn" data-filter="ocean">🌊 Ocean</button>
+    <button class="filter-btn" data-filter="mountains">⛰️ Mountains</button>
+    <button class="filter-btn" data-filter="wildlife">🦁 Wildlife</button>
+  </nav>
+
+  <!-- ===== GALLERY GRID ===== -->
+  <main class="gallery-container">
+    <div class="gallery-grid" id="galleryGrid">
+
+      <!-- Nature -->
+      <div class="gallery-item" data-category="nature" data-index="0">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/forest1/600/400" alt="Forest Path" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Forest Path</span>
+            <span class="overlay-category">Nature</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="city" data-index="1">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/city2/600/400" alt="City Skyline" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">City Skyline</span>
+            <span class="overlay-category">City</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="ocean" data-index="2">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/ocean3/600/400" alt="Ocean Waves" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Ocean Waves</span>
+            <span class="overlay-category">Ocean</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="mountains" data-index="3">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/mount4/600/400" alt="Mountain Peak" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Mountain Peak</span>
+            <span class="overlay-category">Mountains</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="wildlife" data-index="4">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/wild5/600/400" alt="Wild Safari" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Wild Safari</span>
+            <span class="overlay-category">Wildlife</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="nature" data-index="5">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/flower6/600/400" alt="Wildflowers" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Wildflowers</span>
+            <span class="overlay-category">Nature</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="city" data-index="6">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/street7/600/400" alt="Street Lights" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Street Lights</span>
+            <span class="overlay-category">City</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="ocean" data-index="7">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/beach8/600/400" alt="Sunset Beach" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Sunset Beach</span>
+            <span class="overlay-category">Ocean</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="mountains" data-index="8">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/snow9/600/400" alt="Snowy Alps" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Snowy Alps</span>
+            <span class="overlay-category">Mountains</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="wildlife" data-index="9">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/bird10/600/400" alt="Tropical Bird" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Tropical Bird</span>
+            <span class="overlay-category">Wildlife</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="nature" data-index="10">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/lake11/600/400" alt="Calm Lake" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Calm Lake</span>
+            <span class="overlay-category">Nature</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="city" data-index="11">
+        <div class="img-wrapper">
+          <img src="https://picsum.photos/seed/bridge12/600/400" alt="Modern Bridge" loading="lazy" />
+          <div class="overlay">
+            <span class="overlay-title">Modern Bridge</span>
+            <span class="overlay-category">City</span>
+            <button class="zoom-btn" aria-label="Open lightbox">🔍 View</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Empty state -->
+    <p class="no-results hidden" id="noResults">No images found for this category.</p>
+  </main>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+
+      <!-- Close -->
+      <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+
+      <!-- Image area -->
+      <div class="lb-img-area">
+        <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+        <div class="lb-img-wrapper">
+          <img src="" alt="" id="lbImg" />
+        </div>
+        <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">&#8250;</button>
+      </div>
+
+      <!-- Caption -->
+      <div class="lb-caption">
+        <span id="lbTitle"></span>
+        <span class="lb-counter" id="lbCounter"></span>
+      </div>
+
+      <!-- Filter controls inside lightbox (Bonus) -->
+      <div class="lb-filters">
+        <span class="lb-filter-label">CSS Filter:</span>
+        <button class="lb-filter-btn active" data-filter-css="none">Normal</button>
+        <button class="lb-filter-btn" data-filter-css="grayscale(100%)">B&amp;W</button>
+        <button class="lb-filter-btn" data-filter-css="sepia(80%)">Sepia</button>
+        <button class="lb-filter-btn" data-filter-css="saturate(200%) hue-rotate(30deg)">Vivid</button>
+        <button class="lb-filter-btn" data-filter-css="invert(100%)">Invert</button>
+        <button class="lb-filter-btn" data-filter-css="blur(2px) brightness(1.1)">Dream</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <footer class="site-footer">
+    <p>Made with ❤️ · PhotoGallery &copy; 2026</p>
+  </footer>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
